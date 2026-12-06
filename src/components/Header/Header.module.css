@@ -9,8 +9,7 @@
 .header__logo {
   width: 62px;
   height: auto;
-  transform: rotate(21deg);
-  transform: translateY(5px);
+  transform: rotate(21deg) translateY(5px);
 }
 
 .header__title {

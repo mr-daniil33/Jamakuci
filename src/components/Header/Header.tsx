@@ -9,7 +9,7 @@ export default function Header() {
         <Image
           className={styles.header__menu}
           src="/images/menu.svg"
-          alt="Открыть меню"
+          alt=""
           width={34}
           height={25}
         />
@@ -21,9 +21,10 @@ export default function Header() {
         <Image
           className={styles.header__logo}
           src="/images/logo.webp"
-          alt="На главную jamakuci"
-          width={4534}
-          height={4539}
+          alt="Логотип Jamakuci"
+          width={781}
+          height={783}
+          sizes="62px"
         />
       </Link>
     </header>
