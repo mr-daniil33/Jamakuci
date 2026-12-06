@@ -1,0 +1,19 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 1rem;
+  padding-block: 1rem;
+}
+
+.header__logo {
+  width: 62px;
+  height: auto;
+  transform: rotate(21deg);
+  transform: translateY(5px);
+}
+
+.header__title {
+  font-size: 3rem;
+  font-weight: 200;
+}
