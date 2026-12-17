@@ -1,18 +1,26 @@
 .header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  place-items: center;
   padding-inline: 1rem;
   padding-block: 1rem;
 }
 
-.header__logo {
+.header__mascot {
   width: 62px;
   height: auto;
   transform: rotate(21deg) translateY(5px);
 }
 
 .header__title {
-  font-size: 3rem;
+  font-size: clamp(2rem, 10vw, 3rem);
   font-weight: 200;
+}
+
+.header__menu {
+  justify-self: start;
+}
+
+.header__logo {
+  justify-self: end;
 }

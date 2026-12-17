@@ -1,0 +1,45 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 1rem;
+  padding-block: 1rem;
+}
+
+.footer__logo {
+  width: 62px;
+  height: auto;
+  opacity: 0.4;
+  transform: rotate(-15deg) scaleX(-1);
+}
+
+.footer__watermark {
+  width: 54px;
+  height: auto;
+  opacity: 0.4;
+}
+
+.footer__title {
+  opacity: 0.4;
+  font-weight: 300;
+}
+
+.footer__title::after,
+.footer__title::before {
+  content: "";
+  display: inline-block;
+  background-color: var(--color-text);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  opacity: 0.4;
+  vertical-align: middle;
+}
+
+.footer__title::before {
+  margin-right: 10px;
+}
+
+.footer__title::after {
+  margin-left: 10px;
+}
