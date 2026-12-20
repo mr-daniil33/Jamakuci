@@ -17,6 +17,10 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+body:has(dialog:modal) {
+  overflow: hidden;
+}
+
 main {
   flex-grow: 1;
 }
