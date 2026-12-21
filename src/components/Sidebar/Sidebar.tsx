@@ -15,13 +15,15 @@ export default function Sidebar({ sidebarRef }: SidebarProps) {
       aria-label="Главное меню"
       closedby="any"
     >
+      <div className={styles.sidebar__menu}>
       <button
         aria-label="Закрыть меню"
-        className={styles.sidebar__menu}
+        className={styles.sidebar__button}
         onClick={() => sidebarRef.current?.close()}
       >
         <Image src="/images/menu.svg" alt="" width={34} height={25} />
       </button>
+      </div>
       <nav>
         <ul className={styles.sidebar__list}>
           <li>

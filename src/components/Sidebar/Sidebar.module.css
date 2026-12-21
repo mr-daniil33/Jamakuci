@@ -2,7 +2,9 @@
   width: 85%;
   min-height: 100vh;
   min-height: 100dvh;
-  padding: 3rem;
+  padding-bottom: 3rem;
+  padding-left: 3rem;
+  padding-right: 2rem;
   border: none;
   transform: translateX(-100%);
 
@@ -14,6 +16,12 @@
 
 .sidebar__menu {
   margin-left: auto;
+  min-height: 6rem;
+  display: grid;
+  place-items: center end;
+}
+
+.sidebar__button {
   display: block;
 }
 
