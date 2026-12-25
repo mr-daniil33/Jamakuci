@@ -8,6 +8,9 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ sidebarRef }: SidebarProps) {
+  function closeSidebar() {
+    sidebarRef.current?.close();
+  }
   return (
     <dialog
       ref={sidebarRef}
@@ -19,7 +22,7 @@ export default function Sidebar({ sidebarRef }: SidebarProps) {
         <button
           aria-label="Закрыть меню"
           className={styles.sidebar__button}
-          onClick={() => sidebarRef.current?.close()}
+          onClick={closeSidebar}
         >
           <Image src="/images/menu.svg" alt="" width={34} height={25} />
         </button>
@@ -27,10 +30,14 @@ export default function Sidebar({ sidebarRef }: SidebarProps) {
       <nav>
         <ul className={styles.sidebar__list}>
           <li>
-            <Link href="/iz-chashchi">комикс</Link>
+            <Link href="/iz-chashchi" onClick={closeSidebar}>
+              комикс
+            </Link>
           </li>
           <li>
-            <Link href="#">контакты</Link>
+            <Link href="#" onClick={closeSidebar}>
+              контакты
+            </Link>
           </li>
         </ul>
       </nav>
