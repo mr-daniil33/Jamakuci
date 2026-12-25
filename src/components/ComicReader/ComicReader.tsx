@@ -27,7 +27,7 @@ export default function ComicReader({
               alt="Страница комикса"
               width={image.width}
               height={image.height}
-              sizes="70vw"
+              sizes="80vw"
               key={image.src}
             />
           );
