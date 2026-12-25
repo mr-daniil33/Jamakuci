@@ -21,7 +21,8 @@
 .comicReader__controllers a,
 .comicReader__contentsLink {
   display: flex;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   text-align: center;
   padding-inline: 0.5rem;
   padding-block: 0.5rem;
