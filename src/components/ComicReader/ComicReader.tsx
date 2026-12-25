@@ -34,10 +34,33 @@ export default function ComicReader({
         })}
       </div>
       <div className={styles.comicReader__controllers}>
-        {prevChapterHref && <Link href={prevChapterHref} aria-label="Предыдущая глава">⟵</Link>}
-        {nextChapterHref && <Link href={nextChapterHref} aria-label="Следующая глава">⟶</Link>}
+        {prevChapterHref && (
+          <Link href={prevChapterHref} aria-label="Предыдущая глава">
+            <Image
+              src={"/images/arrow.svg"}
+              alt="Стрелочка влево"
+              width="48"
+              height="24"
+              sizes="48px"
+            />
+          </Link>
+        )}
+        {nextChapterHref && (
+          <Link href={nextChapterHref} aria-label="Следующая глава">
+            <Image
+              src={"/images/arrow.svg"}
+              alt="Стрелочка вправо"
+              width="48"
+              height="24"
+              sizes="48px"
+              className={styles.comicReader__nextArrow}
+            />
+          </Link>
+        )}
       </div>
-      <Link href={contentsHref} className={styles.comicReader__contentsLink}>вернуться к оглавлению</Link>
+      <Link href={contentsHref} className={styles.comicReader__contentsLink}>
+        вернуться к оглавлению
+      </Link>
     </section>
   );
 }

@@ -34,3 +34,7 @@
 .comicReader__images {
   width: 100%;
 }
+
+.comicReader__nextArrow {
+  transform: rotate(180deg);
+}
