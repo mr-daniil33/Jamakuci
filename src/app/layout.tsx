@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Arsenal_SC } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
 
 const inter = Inter({
@@ -25,7 +24,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ru" className={inter.variable + " " + arsenal_SC.variable}>
       <body>
-        <Header />
         {children}
         <Footer />
       </body>

@@ -3,14 +3,15 @@
 import styles from "./Header.module.css";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import Sidebar from "../Sidebar/Sidebar";
 import { useRef } from "react";
 
-export default function Header() {
+interface HeaderProps {
+  showLogo: boolean;
+}
+
+export default function Header({ showLogo }: HeaderProps) {
   const sidebarRef = useRef<HTMLDialogElement>(null);
-  const pathname = usePathname();
-  const isHomePage = pathname === "/";
   return (
     <>
       <header className={styles.header}>
@@ -24,7 +25,7 @@ export default function Header() {
         <Link href="/" className={styles.header__title}>
           jamakuci
         </Link>
-        {!isHomePage && (
+        {showLogo && (
           <Link href="/" className={styles.header__logo}>
             <Image
               className={styles.header__mascot}

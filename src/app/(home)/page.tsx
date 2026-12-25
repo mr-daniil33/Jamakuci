@@ -69,19 +69,25 @@ function ComicCard({ cover, href, title, width, height }: ComicCardProps) {
 
 export default function Home() {
   return (
-    <main>
+    <>
       <Hero />
       <SectionDivider />
       <ComicCard
         cover="iz-chashchi/iz-chashchi_book.webp"
         title='читать "Из чащи"'
-        href="/comics/iz-chashchi"
+        href="/iz-chashchi"
         width={1588}
         height={1900}
       />
       <SectionDivider />
-      <ComicCard cover="in-progress_book.webp" title="скоро..." href="#" width={1363} height={1548} />
+      <ComicCard
+        cover="in-progress_book.webp"
+        title="скоро..."
+        href="#"
+        width={1363}
+        height={1548}
+      />
       <SectionDivider />
-    </main>
+    </>
   );
 }

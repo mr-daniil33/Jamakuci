@@ -1,0 +1,39 @@
+.comicPage__cover {
+  height: auto;
+  width: 55vw;
+}
+
+.comicPage__comic {
+  padding-block: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.comicPage__title {
+  font-size: 2rem;
+  font-weight: 200;
+}
+
+.comicPage__contents {
+  font-size: 1.25rem;
+  font-weight: 200;
+  padding-left: 1rem;
+}
+
+.comicPage__contents li::before {
+  content: "•";
+}
+
+.comicPage__contents li {
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.comicPage__contents li + li {
+  margin-top: 1rem;
+}

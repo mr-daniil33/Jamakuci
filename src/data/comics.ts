@@ -1,12 +1,18 @@
-interface Comic {
+export interface Comic {
   title: string;
   cover: string;
   chapters: Array<Chapter>;
 }
 
-interface Chapter {
+export interface Chapter {
   number: number;
-  images: Array<string>;
+  images: Array<ComicImage>;
+}
+
+interface ComicImage {
+  src: string;
+  width: number;
+  height: number;
 }
 
 export const comics: Record<string, Comic> = {
@@ -16,7 +22,28 @@ export const comics: Record<string, Comic> = {
     chapters: [
       {
         number: 0,
-        images: ["/comics/iz-chashchi/chapter_0/chapter0.webp"],
+        images: [
+          {
+            src: "/comics/iz-chashchi/chapter_0/chapter0.webp",
+            width: 2480,
+            height: 10282,
+          },
+        ],
+      },
+      {
+        number: 1,
+        images: [
+          {
+            src: "/comics/iz-chashchi/chapter_1/chapter1-1.webp",
+            width: 2406,
+            height: 16383,
+          },
+          {
+            src: "/comics/iz-chashchi/chapter_1/chapter1-2.webp",
+            width: 2480,
+            height: 13517,
+          },
+        ],
       },
     ],
   },
