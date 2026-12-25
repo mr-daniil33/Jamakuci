@@ -22,6 +22,7 @@
 .comicReader__contentsLink {
   display: flex;
   place-items: center;
+  text-align: center;
   padding-inline: 0.5rem;
   padding-block: 0.5rem;
   font-size: 1.5rem;
