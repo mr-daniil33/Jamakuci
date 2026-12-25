@@ -27,7 +27,7 @@ export default function Sidebar({ sidebarRef }: SidebarProps) {
       <nav>
         <ul className={styles.sidebar__list}>
           <li>
-            <Link href="#">комикс</Link>
+            <Link href="/iz-chashchi">комикс</Link>
           </li>
           <li>
             <Link href="#">контакты</Link>

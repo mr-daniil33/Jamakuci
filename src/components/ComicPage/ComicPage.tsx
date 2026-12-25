@@ -13,6 +13,7 @@ export default function ComicPage({
     <>
       <section className={styles.comicPage__comic}>
         <Image
+          loading="eager"
           className={styles.comicPage__cover}
           src={cover}
           alt="Обложка комикса"
