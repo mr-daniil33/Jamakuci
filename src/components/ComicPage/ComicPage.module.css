@@ -1,14 +1,15 @@
 .comicPage__cover {
+  margin-inline: auto;
   height: auto;
   width: 55vw;
 }
 
-.comicPage__comic {
-  padding-block: 2rem;
+.comicPage__container {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
+  align-items: stretch;
+  padding-top: 1rem;
   gap: 1rem;
 }
 
@@ -21,6 +22,7 @@
   font-size: 1.25rem;
   font-weight: 200;
   padding-left: 1rem;
+  align-self: flex-start;
 }
 
 .comicPage__contents li::before {
@@ -34,6 +36,45 @@
   gap: 4px;
 }
 
+.comicPage__comic {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
 .comicPage__contents li + li {
   margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .comicPage__cover {
+    width: clamp(280px, 27vw, 390px);
+    margin-inline: 0;
+  }
+
+  .comicPage__title {
+    font-size: clamp(2.5rem, 3vw, 3.5rem);
+  }
+
+  .comicPage__contents {
+    font-size: clamp(1.375rem, 1.8vw, 1.625rem);
+    padding-left: 0;
+  }
+
+  .comicPage__contents li + li {
+    margin-top: clamp(1rem, 1vw, 1.5rem);
+  }
+
+  .comicPage__container {
+    flex-direction: row;
+    gap: clamp(3rem, 5vw, 7.5rem);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .comicPage__comic {
+    gap: clamp(1.5rem, 2vw, 2.25rem);
+  }
 }

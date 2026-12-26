@@ -17,23 +17,23 @@ export default function Header({ showLogo }: HeaderProps) {
       <header className={styles.header}>
         <button
           aria-label="Открыть меню"
-          className={styles.header__menu}
+          className={`${styles.header__menu} interactive-icon`}
           onClick={() => sidebarRef.current?.showModal()}
         >
           <Image src="/images/menu.svg" alt="" width={34} height={25} />
         </button>
-        <Link href="/" className={styles.header__title}>
+        <Link href="/" className={`${styles.header__title} interactive-icon`}>
           jamakuci
         </Link>
         {showLogo && (
-          <Link href="/" className={styles.header__logo}>
+          <Link href="/" className={`${styles.header__logo} interactive-icon`}>
             <Image
               className={styles.header__mascot}
               src="/images/logo.webp"
               alt="Логотип Jamakuci"
               width={781}
               height={783}
-              sizes="62px"
+              sizes="clamp(62px, 5vw, 72px)"
             />
           </Link>
         )}

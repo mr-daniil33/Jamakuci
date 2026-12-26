@@ -11,9 +11,12 @@ export default function Footer() {
         alt="Логотип Jamakuci"
         width={781}
         height={783}
-        sizes="62px"
+        sizes="clamp(62px, 5vw, 72px)"
       />
-      <Link href="/contacts" className={styles.footer__title}>
+      <Link
+        href="/contacts"
+        className={`${styles.footer__title} interactive-icon`}
+      >
         контакты
       </Link>
       <Image
@@ -22,7 +25,7 @@ export default function Footer() {
         alt="Вотермарка Jamakuci"
         width={2048}
         height={2048}
-        sizes="54px"
+        sizes="clamp(54px, 4vw, 64px)"
       />
     </footer>
   );

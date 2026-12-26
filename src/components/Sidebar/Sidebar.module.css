@@ -1,5 +1,6 @@
 .sidebar {
   width: 85%;
+  max-width: clamp(380px, 28vw, 420px);
   min-height: 100vh;
   min-height: 100dvh;
   padding-bottom: 3rem;
@@ -46,7 +47,8 @@
 }
 
 .sidebar::backdrop {
-  background-color: #ccc;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(3px);
   opacity: 0;
 
   transition:

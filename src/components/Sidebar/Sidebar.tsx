@@ -30,12 +30,20 @@ export default function Sidebar({ sidebarRef }: SidebarProps) {
       <nav>
         <ul className={styles.sidebar__list}>
           <li>
-            <Link href="/iz-chashchi" onClick={closeSidebar}>
+            <Link
+              href="/iz-chashchi"
+              onClick={closeSidebar}
+              className="interactive-link"
+            >
               комикс
             </Link>
           </li>
           <li>
-            <Link href="#" onClick={closeSidebar}>
+            <Link
+              href="/contacts"
+              onClick={closeSidebar}
+              className="interactive-link"
+            >
               контакты
             </Link>
           </li>

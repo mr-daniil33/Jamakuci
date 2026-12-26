@@ -14,6 +14,7 @@
   width: 50%;
   height: auto;
   float: right;
+  order: 2;
 }
 
 .hero__description {
@@ -43,12 +44,15 @@
 
 .comic__link {
   width: 70%;
+  display: grid;
 }
 
 .comic__book {
   display: block;
   width: 100%;
   height: auto;
+  grid-area: 1 / 1;
+  transition: opacity 0.15s ease-in-out;
 }
 
 .comic__button {
@@ -58,4 +62,68 @@
   padding-block: 0.6rem;
   border-radius: 12px;
   border: solid 1px var(--color-border);
+}
+
+.comic__bookClosed {
+  opacity: 1;
+}
+
+.comic__bookOpened {
+  opacity: 0;
+}
+
+.comic__link:is(:hover, :active, :focus-visible) .comic__bookClosed {
+  opacity: 0;
+}
+
+.comic__link:is(:hover, :active, :focus-visible) .comic__bookOpened {
+  opacity: 1;
+}
+
+@media (min-width: 640px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    max-width: clamp(900px, 65vw, 1000px);
+    margin-inline: auto;
+    gap: clamp(3rem, 4vw, 4rem);
+  }
+
+  .hero__title {
+    width: clamp(200px, 15vw, 260px);
+    padding-top: 0;
+  }
+
+  .hero__description {
+    font-size: clamp(1.625rem, 2vw, 1.875rem);
+  }
+
+  .hero__mascotGiant {
+    width: clamp(180px, 13vw, 220px);
+  }
+
+  .comic__showcase > .divider {
+    display: none;
+  }
+
+  .comic__showcase {
+    display: flex;
+    margin-inline: auto;
+    justify-content: center;
+    align-items: stretch;
+    max-width: clamp(900px, 65vw, 1000px);
+    gap: clamp(100px, 10vw, 180px);
+  }
+
+  .comic__book {
+    width: clamp(200px, 16vw, 260px);
+  }
+
+  .comic__link {
+    width: auto;
+  }
+
+  .comic__button {
+    margin-top: auto;
+  }
 }

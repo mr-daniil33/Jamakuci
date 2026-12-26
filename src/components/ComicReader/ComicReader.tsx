@@ -27,7 +27,7 @@ export default function ComicReader({
               alt="Страница комикса"
               width={image.width}
               height={image.height}
-              sizes="100vw"
+              sizes="(min-width: 800px) 800px, 100vw"
               key={image.src}
             />
           );
@@ -35,7 +35,11 @@ export default function ComicReader({
       </div>
       <div className={styles.comicReader__controllers}>
         {prevChapterHref && (
-          <Link href={prevChapterHref} aria-label="Предыдущая глава">
+          <Link
+            href={prevChapterHref}
+            aria-label="Предыдущая глава"
+            className="interactive-button"
+          >
             <Image
               src={"/images/arrow.svg"}
               alt="Стрелочка влево"
@@ -46,7 +50,11 @@ export default function ComicReader({
           </Link>
         )}
         {nextChapterHref && (
-          <Link href={nextChapterHref} aria-label="Следующая глава">
+          <Link
+            href={nextChapterHref}
+            aria-label="Следующая глава"
+            className="interactive-button"
+          >
             <Image
               src={"/images/arrow.svg"}
               alt="Стрелочка вправо"
@@ -58,7 +66,10 @@ export default function ComicReader({
           </Link>
         )}
       </div>
-      <Link href={contentsHref} className={styles.comicReader__contentsLink}>
+      <Link
+        href={contentsHref}
+        className={`${styles.comicReader__contentsLink} interactive-button`}
+      >
         вернуться к оглавлению
       </Link>
     </section>
