@@ -3,7 +3,7 @@
   align-items: center;
   flex-direction: column;
   gap: 2.5rem;
-  padding-top: 3rem;
+  padding-block: 3rem;
 }
 
 .contacts__links {

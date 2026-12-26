@@ -72,11 +72,11 @@
   opacity: 0;
 }
 
-.comic__link:is(:hover, :active, :focus-visible) .comic__bookClosed {
+.comic__link:is(:hover, :focus-visible) .comic__bookClosed {
   opacity: 0;
 }
 
-.comic__link:is(:hover, :active, :focus-visible) .comic__bookOpened {
+.comic__link:is(:hover, :focus-visible) .comic__bookOpened {
   opacity: 1;
 }
 
